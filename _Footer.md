@@ -1,5 +1,5 @@
 # **1.1 propósito**
-# El propósito principal es definir con el mayor nivel de detalle posible todos los requerimientos necesarios para el correcto desarrollo, implementación y validación del sistema.
+El propósito principal es definir con el mayor nivel de detalle posible todos los requerimientos necesarios para el correcto desarrollo, implementación y validación del sistema.
 
 La Plataforma de Pedidos para un Restaurante está diseñada para optimizar el proceso de gestión de pedidos, permitiendo que los clientes realicen órdenes en línea, personalicen sus platos, realicen pagos digitales y reciban notificaciones sobre el estado de sus pedidos.
 A su vez, el sistema busca mejorar la eficiencia operativa del restaurante, ofreciendo herramientas para la administración de productos del menú, la gestión de pedidos activos y la comunicación entre cocina, repartidores y clientes.
